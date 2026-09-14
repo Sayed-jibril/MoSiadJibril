@@ -3075,16 +3075,84 @@
 
     <!-- PUBLICATIONS -->
     <section id="publications" class="alt">
+      <style>
+        /* Status badge variants — scoped to publications section */
+        .pub-badge.pub-status-submitted {
+          background: #fff5e6;
+          border-color: #f0c98a;
+          color: #8a5a12;
+        }
+        .pub-badge.pub-status-accepted {
+          background: #e8f6ee;
+          border-color: #a8d9b8;
+          color: #1e6b3a;
+        }
+        .pub-badge.pub-status-review {
+          background: var(--paper-soft-2);
+          border-color: var(--line);
+          color: var(--muted);
+        }
+        .pub-item .pub-status-dot {
+          display: inline-block;
+          width: 6px;
+          height: 6px;
+          border-radius: 50%;
+          margin-right: 0.45rem;
+          vertical-align: middle;
+        }
+        .pub-status-submitted .pub-status-dot {
+          background: #c9871f;
+        }
+        .pub-status-accepted .pub-status-dot {
+          background: #2e8b57;
+        }
+        .pub-status-review .pub-status-dot {
+          background: var(--muted-2);
+        }
+
+        /* Conference variant — distinguishes venue type from journals */
+        .pub-venue.pub-venue-conference {
+          color: var(--accent);
+          font-weight: 600;
+        }
+        .pub-venue.pub-venue-conference::before {
+          content: "\f0c1"; /* fa-link */
+          font-family: "Font Awesome 6 Free";
+          font-weight: 900;
+          font-size: 0.7rem;
+          margin-right: 0.45rem;
+          opacity: 0.7;
+        }
+      </style>
+
       <div class="container">
         <div class="eyebrow">Academic Output</div>
         <h2 class="section-title">Publications</h2>
         <p class="section-intro">
-          Academic and research writing spanning machine learning applications,
-          biomedical AI reliability, and robust learning under distribution
-          shift.
+          Peer-reviewed and submitted research spanning biomedical AI
+          reliability, renewable energy forecasting, and robust learning under
+          distribution shift.
         </p>
+
         <div class="pub-list">
+          <!-- 1. BioTrust-RAG — Journal, Submitted -->
           <div class="pub-item reveal">
+            <div class="pub-icon"><i class="fas fa-notes-medical"></i></div>
+            <div>
+              <div class="pub-title">
+                BioTrust-RAG: A Diagnostic Framework for Corpus Misalignment,
+                Evaluation Artifacts, and Calibrated Abstention in Biomedical
+                Question Answering
+              </div>
+              <div class="pub-venue">Artificial Intelligence In Medicine</div>
+              <span class="pub-badge pub-status-submitted">
+                <span class="pub-status-dot"></span>Submitted
+              </span>
+            </div>
+          </div>
+
+          <!-- 2. Renewable Energy Forecasting — Journal, Accepted -->
+          <div class="pub-item reveal d1">
             <div class="pub-icon"><i class="fas fa-solar-panel"></i></div>
             <div>
               <div class="pub-title">
@@ -3092,32 +3160,44 @@
                 Developments, Challenges and Future Prospects
               </div>
               <div class="pub-venue">Latin American Journal of Computing</div>
-              <span class="pub-badge">Research Paper</span>
+              <span class="pub-badge pub-status-accepted">
+                <span class="pub-status-dot"></span>Accepted — in processing of
+                publishing
+              </span>
             </div>
           </div>
-          <div class="pub-item reveal d1">
-            <div class="pub-icon"><i class="fas fa-notes-medical"></i></div>
+
+          <!-- 3. Biomedical RAG Systematic Review — Conference, Accepted -->
+          <div class="pub-item reveal d2">
+            <div class="pub-icon"><i class="fas fa-flask"></i></div>
             <div>
               <div class="pub-title">
                 Biomedical Retrieval-Augmented Generation: A Systematic Review
                 of Hallucination Evaluation, Evidence Grounding, and Abstention
               </div>
-              <div class="pub-venue">
-                Nutral Conference in Computer Science and Engineering
-                (CompGineer)
+              <div class="pub-venue pub-venue-conference">
+                Nutral Conference Lombok Series 2026
               </div>
-              <span class="pub-badge">Research Paper</span>
+              <span class="pub-badge pub-status-accepted">
+                <span class="pub-status-dot"></span>Accepted — in processing of
+                publishing
+              </span>
             </div>
           </div>
-          <div class="pub-item reveal d2">
+
+          <!-- 4. Diffusion-Augmented TTA — Journal, Accepted -->
+          <div class="pub-item reveal d3">
             <div class="pub-icon"><i class="fas fa-table-cells"></i></div>
             <div>
               <div class="pub-title">
                 Diffusion-Augmented Test-Time Adaptation for Tabular Data:
                 Sample Synthesis for Distribution Shift Mitigation
               </div>
-              <div class="pub-venue">Computer Science (CO-SCIENCE)</div>
-              <span class="pub-badge">Research Paper</span>
+              <div class="pub-venue">Computer Science Journal (CO-SCIENCE)</div>
+              <span class="pub-badge pub-status-accepted">
+                <span class="pub-status-dot"></span>Accepted — in processing of
+                publishing
+              </span>
             </div>
           </div>
         </div>
